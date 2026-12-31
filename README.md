@@ -3,7 +3,7 @@
 # Chure Canopy Watch
 **Mapping forest structure and low-canopy hotspots in Nepal’s Chure Region**
 
-Author: **Charan Bhattarai** ([@chara1243](https://github.com/chara1243))
+Author: **Charan Bhattarai** 
 
 🌐 **[Open the website](https://chara1243.github.io/chure-canopy-watch/)**
 
