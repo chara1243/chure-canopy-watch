@@ -1,28 +1,17 @@
-:root{--night:#06281f;--leaf:#7be08a;--sun:#ffd447;--sky:#6fd6ff;--clay:#ff8a5c;--text:#f2fff6}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--night);color:var(--text);font:400 1.35rem/1.65 'Source Sans 3',sans-serif}
-h1,h2{font-family:'Bricolage Grotesque',sans-serif;line-height:1.05}
-header{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:8vw;position:relative;overflow:hidden}
-h1{margin:0;font-size:clamp(3.2rem,11vw,9rem);background:linear-gradient(90deg,var(--sun),var(--leaf),var(--sky),var(--sun));background-size:300%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 10s linear infinite}
-header p{font-size:clamp(1.5rem,3vw,2.3rem);max-width:30ch;margin:.6em 0}
-.author{color:var(--clay);font-weight:600}
-.button{display:inline-block;background:var(--sun);color:var(--night);padding:.6em 1.4em;border-radius:8px;font-weight:600;text-decoration:none;z-index:1}
-.button:hover,.button:focus-visible{background:var(--sky)}
-.trees{position:absolute;left:0;right:0;bottom:0;height:16vh;background:var(--leaf);opacity:.35;transform-origin:bottom;clip-path:polygon(0 100%,0 60%,8% 20%,15% 70%,24% 5%,33% 65%,42% 35%,50% 75%,60% 0,69% 60%,78% 25%,88% 70%,95% 15%,100% 55%,100% 100%);animation:grow 2s ease-out}
-main{max-width:1100px;margin:auto;padding:0 6vw}
-section{padding:5rem 0}
-h2{font-size:clamp(2.4rem,6vw,4.5rem);color:var(--sky)}
-figure{margin:0 0 4rem}
-img{width:100%;border:4px solid var(--leaf);border-radius:12px;cursor:zoom-in}
-img.zoom{position:fixed;inset:0;width:100vw;height:100vh;object-fit:contain;background:#000;z-index:5;cursor:zoom-out;border:0;border-radius:0}
-.empty{display:none;border:4px dashed var(--clay);border-radius:12px;padding:6rem 1rem;text-align:center}
-figure.missing img{display:none}
-figure.missing .empty{display:block}
-figcaption{color:var(--sun);font-size:1.6rem}
-.classes{list-style:none;padding:0}
-.classes li{color:var(--c);font-size:clamp(1.8rem,4vw,3rem);font-weight:600;border-left:14px solid var(--c);padding-left:.6em;margin:.4em 0}
-footer{text-align:center;padding:3rem;color:var(--leaf)}
+body{margin:0;background:#06281f;color:#f2fff6;font:1.3rem/1.6 system-ui,sans-serif}
+header{padding:5rem 6vw;text-align:center}
+h1{margin:0;font-size:clamp(3rem,9vw,7rem);line-height:1.05;background:linear-gradient(90deg,#ffd447,#7be08a,#6fd6ff,#ffd447);background-size:300%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 10s linear infinite}
+main{max-width:1100px;margin:auto;padding:0 4vw}
+h2{font-size:clamp(2rem,5vw,3.5rem);color:#6fd6ff;margin-top:4rem}
+figure{margin:0 0 2rem}
+img{width:100%;border:4px solid #7be08a;border-radius:12px}
+figcaption,#gedi{color:#ffd447}
+label{display:inline-block;margin:0 1.5rem 1rem 0}
+select{font:inherit;padding:.3em;border-radius:6px}
+.box{position:relative;height:440px;background:#fff;border-radius:12px;padding:1rem;margin-bottom:2rem}
+.tall{height:560px}
+.note{color:#ff8a5c}
+footer{text-align:center;padding:3rem}
 @keyframes flow{to{background-position:300%}}
-@keyframes grow{from{transform:scaleY(0)}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+@media (prefers-reduced-motion:reduce){h1{animation:none}}
