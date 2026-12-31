@@ -13,11 +13,7 @@ Author: **Charan Bhattarai** ([@chara1243](https://github.com/chara1243))
 - Ranks them using forest loss, fire, slope and NDVI trend
 - Summarises results by district and physiographic region
 
-## Run the analysis
-1. Open the [Earth Engine Code Editor](https://code.earthengine.google.com/).
-2. Paste `gee/chure_canopy_analysis_v2.js`.
-3. Replace the asset paths with assets you can access.
-4. Click **Run**, then start exports in the **Tasks** tab.
+
 
 ## Limitations
 Hotspots are screening results, not confirmed degradation. ETH canopy height was trained on GEDI, so the GEDI comparison is not independent validation.
