@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240">
+  <style>
+    .t{transform-origin:0 240px;animation:g 2s ease-out}
+    text{font-family:sans-serif;font-weight:800}
+    @keyframes g{from{transform:scaleY(0)}}
+  </style>
+  <rect width="900" height="240" fill="#06281f"/>
+  <path class="t" fill="#2f8f5b" d="M0 240V190L80 140L150 200L240 130L330 195L450 150L560 205L660 135L780 200L850 150L900 185V240Z"/>
+  <text x="40" y="80" font-size="52" fill="#ffd447">Chure Canopy Watch</text>
+  <text x="40" y="120" font-size="24" fill="#6fd6ff">Charan Bhattarai</text>
+</svg>
