@@ -1,57 +1,45 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Chure Canopy Watch | Charan Bhattarai</title>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <header>
-    <h1>Chure Canopy Watch</h1>
-    <p>Mapping forest structure and potential low-canopy areas in Nepal’s Chure Region</p>
-    <p class="author">By Charan Bhattarai</p>
-    <a class="button" href="#maps">View the maps</a>
-    <div class="trees" aria-hidden="true"></div>
-  </header>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chure Canopy Watch | Charan Bhattarai</title>
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header><h1>Chure Canopy Watch</h1>
+<p>Forest canopy in Nepal’s Chure Region, by Charan Bhattarai</p></header>
+<main>
+<h2>Maps</h2>
+<figure><img src="maps/map1.png" alt="Map of Nepal with the Chure canopy layer and protected areas"><figcaption>Map 1. Chure canopy layer and protected areas (blue). Basemap © Google.</figcaption></figure>
+<figure><img src="maps/map2.png" alt="Satellite map of the Chure analysis area and protected areas"><figcaption>Map 2. Chure analysis layers, boundary (red) and protected areas (blue). Basemap © Google.</figcaption></figure>
 
-  <main>
-    <section id="maps">
-      <h2>Project maps</h2>
-      <figure>
-        <img src="maps/map1.png" alt="Canopy height in the Chure Region, 2020">
-        <p class="empty">Map 1 goes here: upload maps/map1.png</p>
-        <figcaption>Map 1. Canopy height, 2020</figcaption>
-      </figure>
-      <figure>
-        <img src="maps/map2.png" alt="Potential low-canopy hotspots in the Chure Region">
-        <p class="empty">Map 2 goes here: upload maps/map2.png</p>
-        <figcaption>Map 2. Potential low-canopy hotspots</figcaption>
-      </figure>
-    </section>
+<h2>Compare districts</h2>
+<p>Districts with less than 50 km² inside Chure are not shown.</p>
+<label>Measure <select id="metric"></select></label>
+<label>Chart <select id="type"><option value="bar">Bar</option><option value="line">Line</option></select></label>
+<div class="box tall"><canvas id="rank"></canvas></div>
 
-    <section>
-      <h2>Canopy height classes</h2>
-      <ul class="classes">
-        <li style="--c:#fff3a3">Below 2 m</li>
-        <li style="--c:#d9f0a3">2 to 5 m</li>
-        <li style="--c:#addd8e">5 to 10 m</li>
-        <li style="--c:#78c679">10 to 20 m</li>
-        <li style="--c:#41c978">20 to 30 m</li>
-        <li style="--c:#2bd9b0">30 m and above</li>
-      </ul>
-    </section>
+<h2>Canopy height classes</h2>
+<label>District <select id="district"></select></label>
+<div class="box"><canvas id="pie"></canvas></div>
 
-    <section>
-      <h2>How it works</h2>
-      <p>Google Earth Engine combines ETH canopy height, Hansen forest change, WorldCover, Dynamic World, MODIS, Sentinel-2, GEDI, CHIRPS, SRTM, WorldPop and protected-area data.</p>
-      <p>A potential hotspot has a 2 to 10 m canopy on land that had tree cover in 2000. It is a screening result and needs field checking before it can be called degradation.</p>
-      <a class="button" href="https://github.com/chara1243/chure-canopy-watch/blob/main/gee/chure_canopy_analysis_v2.js">Read the analysis code</a>
-    </section>
-  </main>
+<h2>Histogram of district values</h2>
+<p>Uses the measure chosen above.</p>
+<div class="box"><canvas id="hist"></canvas></div>
 
-  <footer>© 2026 Charan Bhattarai</footer>
-  <script src="script.js"></script>
-</body>
-</html>
+<h2>Relationships</h2>
+<label>Compare the measure with <select id="xvar"></select></label>
+<div class="box"><canvas id="scatter"></canvas></div>
+
+<h2>Physiographic regions</h2>
+<div class="box"><canvas id="donut"></canvas></div>
+<div class="box"><canvas id="stack"></canvas></div>
+<div class="box"><canvas id="polar"></canvas></div>
+
+<h2>ETH compared with GEDI</h2>
+<p id="gedi"></p>
+<p class="note">A consistency check only: ETH was trained on GEDI. Hotspot figures are withheld while the uncertainty filter is being revised.</p>
+</main>
+<footer>© 2026 Charan Bhattarai</footer>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+<script src="script.js"></script>
+</body></html>
